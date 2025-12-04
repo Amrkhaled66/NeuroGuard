@@ -1,0 +1,140 @@
+**Prompt for AI Dashboard Wireframe Design:**
+
+---
+
+**Task:** Create a complete, professional dashboard wireframe for an AI system designed for seizure prediction and detection using EEG datasets such as CHB-MIT.
+
+### 🎨 Overall Requirements
+- Design a clean, modern medical-tech user interface.
+- Ensure a professional dashboard layout with a left sidebar navigation.
+- Utilize neutral colors, primarily white and grey, with blue accents for highlights.
+- Establish a clear visual hierarchy with simple icons and easy readability.
+- Focus on a desktop-first design with a responsive mobile variation.
+
+### 🧑‍💼 User Roles
+- Incorporate user profile dropdowns to reflect the following roles without building permission logic:
+  - Researcher
+  - Data Scientist
+  - Clinician
+  - Admin
+
+### 📌 Dashboard Structure (Pages to Create)
+1. **Overview Dashboard (Home)**
+   - **Header:** Include logo, dashboard name “NeuroGuard”, notifications bell, profile menu.
+   - **Sidebar Navigation:**
+     - Overview
+     - Live Monitoring
+     - Historical Analysis
+     - Model Lab
+     - Data Manager
+     - Alerts & Rules
+     - Collaboration
+     - Documentation & Help
+     - Settings
+   - **Main Content Layout:**
+     - **Top KPIs (Cards Row):**
+       - Accuracy
+       - Precision
+       - Recall (Sensitivity)
+       - F1 Score or False Alarm Rate
+     - **Two Main Charts:**
+       - Line Chart labeled “Seizure Prediction Timeline”
+       - Confusion Matrix displayed as a 4-cell grid
+     - **Lower Section:**
+       - Heatmap indicating seizure activity across patients
+       - Recent Alerts list with severity color tags
+
+2. **Live Monitoring Page**
+   - Filters bar with Patient selector, Channels selector, Time window
+   - Display multi-channel EEG waveforms stacked vertically
+   - Prediction probability timeline bar, color-coded
+   - **Right Side Panel:**
+     - Current risk score (gauge or large number)
+     - Predicted seizure window
+     - Play / Pause controls
+
+3. **Historical Analysis Page**
+   - Date range filter
+   - Model version filter
+   - **Charts:**
+     - Performance over time (accuracy/recall curves)
+     - Actual vs predicted seizures (bar chart)
+     - Heatmap for false alarms
+   - **Table Listing Sessions:**
+     - Columns: Subject, Sessions, Seizures, Missed, False Alarms, Metrics
+
+4. **Model Lab**
+   - **Tabs:**
+     - Train Model
+     - Evaluate Model
+     - Compare Models
+   - **Train Model Layout:**
+     - Dataset selector
+     - Preprocessing options (filters, normalization, window size)
+     - Hyperparameter fields
+     - “Start Training” button
+     - Training logs area with chart
+   - **Evaluate Layout:**
+     - Metrics summary
+     - ROC curve
+     - PR curve
+     - Confusion matrix
+   - **Compare Models Layout:**
+     - Table of model versions
+     - Side-by-side radial or bar comparison charts
+     - "Set Active Model" button
+
+5. **Data Manager Page**
+   - “Upload Dataset” button
+   - Modal for file upload (EDF/CSV) + metadata form
+   - Table of datasets (name, size, subjects, date, owner)
+   - Preprocess action button
+   - View sample button
+
+6. **Alerts & Rules Page**
+   - Rule list on the left panel
+   - Rule editor on the right panel:
+     - Condition builder (e.g., “If prediction > 0.8 for 30s”)
+     - Severity level
+     - Notification channel (email, in-app)
+   - Alert log table
+
+7. **Collaboration Page**
+   - Threads grouped by:
+     - Patient
+     - Dataset
+     - Model version
+   - Each thread to include:
+     - Title
+     - Comments
+     - User avatars
+     - Attachments
+     - @mentions
+
+8. **Documentation & Help**
+   - Sidebar with categories
+   - Main content area showing Markdown-style help text
+   - Search bar
+   - Link cards for external research papers
+
+9. **Export & Sharing UI**
+   - On charts: Include a small export toolbar with options to:
+     - Export as PNG
+     - Export as CSV
+     - Export Report as PDF
+   - Sharing modal for email or user-sharing within the system
+
+10. **Mobile Responsive Version**
+    - Design a simplified mobile layout where:
+      - Sidebar collapses into a hamburger menu
+      - KPIs displayed as stacked cards
+      - Charts are scrollable horizontally
+      - Alerts shown as a clean list
+
+### Deliverables Required
+- Generate full wireframe for all pages listed above.
+- Create a consistent visual system detailing spacing, colors, and icon style.
+- Ensure all components are clearly labeled (e.g., KPI card, chart, table section).
+- Optionally, provide a clickable flow of the design.
+
+---
