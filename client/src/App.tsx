@@ -15,11 +15,21 @@ import AlertsRulesPage from "@/pages/alerts-rules";
 import CollaborationPage from "@/pages/collaboration";
 import DocumentationPage from "@/pages/documentation";
 import SettingsPage from "@/pages/settings";
+import PatientsListPage from "@/pages/patients/patients-list";
+import AddPatientPage from "@/pages/patients/add-patient";
+import PatientProfilePage from "@/pages/patients/patient-profile";
+import EEGVisualizationPage from "@/pages/patients/eeg-visualization";
+import PredictionResultsPage from "@/pages/patients/prediction-results";
 
 function Router() {
   return (
     <Switch>
       <Route path="/" component={OverviewPage} />
+      <Route path="/patients" component={PatientsListPage} />
+      <Route path="/patients/add" component={AddPatientPage} />
+      <Route path="/patients/:id" component={PatientProfilePage} />
+      <Route path="/patients/:id/eeg/:sessionId" component={EEGVisualizationPage} />
+      <Route path="/patients/:id/eeg/:sessionId/results" component={PredictionResultsPage} />
       <Route path="/monitoring" component={LiveMonitoringPage} />
       <Route path="/historical" component={HistoricalAnalysisPage} />
       <Route path="/model-lab" component={ModelLabPage} />

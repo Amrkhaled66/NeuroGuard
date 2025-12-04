@@ -32,11 +32,13 @@ import {
   Settings,
   ChevronUp,
   Brain,
+  UserRound,
 } from "lucide-react";
 import { useState } from "react";
 
 const navItems = [
   { title: "Overview", icon: LayoutDashboard, path: "/" },
+  { title: "Patients", icon: UserRound, path: "/patients" },
   { title: "Live Monitoring", icon: Activity, path: "/monitoring" },
   { title: "Historical Analysis", icon: BarChart3, path: "/historical" },
   { title: "Model Lab", icon: FlaskConical, path: "/model-lab" },
